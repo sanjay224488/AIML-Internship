@@ -1,0 +1,6 @@
+
+1. Residential property types contribute the highest total property value.
+2. Major cities dominate total real estate prices compared to smaller cities.
+3. Sale purpose listings account for the majority of total property value.
+4. Price per unit area varies significantly across property categories.
+5. Certain cities show higher price density despite smaller property sizes.
